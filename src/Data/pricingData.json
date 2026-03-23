@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "plan": "Basic",
+    "price": 9.99,
+    "currency": "$",
+    "billing": "per month",
+     "name": "Syed",
+     "uv": 100,
+    "description": "Perfect for individuals and small projects.",
+    "features": [
+      "5 Projects",
+      "10GB Storage",
+      "Basic Analytics",
+      "Email Support"
+    ],
+    "isPopular": false,
+    "buttonLabel": "Get Started"
+  },
+  {
+    "id": 2,
+    "plan": "Pro",
+    "price": 29.99,
+    "currency": "$",
+    "name": "Farhad",
+     "uv": 300,
+    "billing": "per month",
+    "description": "Great for growing teams and businesses.",
+    "features": [
+      "Unlimited Projects",
+      "50GB Storage",
+      "Advanced Analytics",
+      "Priority Support",
+      "Custom Domain"
+    ],
+    "isPopular": true,
+    "buttonLabel": "Get Started"
+  },
+  {
+    "id": 3,
+    "plan": "Enterprise",
+    "price": 99.99,
+    "currency": "$",
+    "name": "Reza",
+     "uv": 600,
+    "billing": "per month",
+    "description": "For large-scale operations and enterprises.",
+    "features": [
+      "Unlimited Projects",
+      "500GB Storage",
+      "Full Analytics Suite",
+      "24/7 Dedicated Support",
+      "Custom Domain",
+      "SLA Guarantee"
+    ],
+    "isPopular": false,
+    "buttonLabel": "Contact Us"
+  }
+]
